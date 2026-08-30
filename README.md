@@ -268,7 +268,7 @@ revenue.db is generated locally by the application. You generally should not com
 
 1. Clone the repository
 
-git clone https://github.com/YOUR-USERNAME/AI-Revenue-Recovery.git
+git clone https://github.com/Manohar59/AI_Revenue_Recovery_Project/tree/main.git
 cd AI-Revenue-Recovery
 
 2. Create a virtual environment
@@ -305,7 +305,7 @@ plotly
 
 SQLite, hashlib, secrets, and pathlib are part of Python's standard library and do not need to be installed separately.
 
-📄 CSV Upload Format
+**📄 CSV Upload Format**
 
 For batch prediction, the uploaded CSV must contain these columns:
 
@@ -352,7 +352,7 @@ The dataset is split into:
 
 with stratification and a fixed random state for reproducibility.
 
-🔄 Application Workflow
+**🔄 Application Workflow**
 
 Transaction Data
        ↓
@@ -376,7 +376,7 @@ Recommended Recovery Action
        ↓
 Business Dashboard / Reports
 
-⚠️ Important Notes
+**⚠️ Important Notes**
 
 This project is intended as a demonstration/portfolio application.
 
@@ -408,7 +408,7 @@ Calibration and threshold optimization based on business costs
 
 In particular, the current model is trained when the application starts and uses a random train/test split. For a real revenue-recovery system, time-based validation and a carefully selected business decision threshold would be more appropriate.
 
-🔮 Future Enhancements
+**🔮 Future Enhancements**
 
 Potential improvements include:
 
@@ -438,7 +438,7 @@ CI/CD pipeline
 
 Production cloud deployment
 
-👨‍💻 Project Purpose
+**👨‍💻 Project Purpose**
 
 This project demonstrates practical skills in:
 
@@ -464,6 +464,6 @@ Data visualization
 
 Business decision support
 
-📜 License
+**📜 License**
 
 This project is available for educational and portfolio purposes. Add an appropriate open-source license if you plan to distribute the project publicly.
