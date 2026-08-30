@@ -325,7 +325,7 @@ amount,days_overdue,customer_tenure_months,previous_failed_payments,customer_seg
 8500,35,48,2,Enterprise,Credit Card,Subscription,West
 1200,5,8,0,SMB,Debit Card,Hardware,North
 
-📈 Model Evaluation
+**📈 Model Evaluation**
 
 The application evaluates the Logistic Regression model using a train/test split.
 
@@ -463,6 +463,12 @@ SQL/SQLite database usage
 Data visualization
 
 Business decision support
+
+**Results:**
+<img width="1917" height="1078" alt="Login Page" src="https://github.com/user-attachments/assets/5f452545-e631-449f-9f0f-a076d150613f" />
+<img width="1917" height="1078" alt="Recovery Data Page" src="https://github.com/user-attachments/assets/402b5a27-fb4f-410e-8419-afc8be0bd422" />
+
+
 
 **📜 License**
 
